@@ -84,8 +84,8 @@ The notebook covers:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
-   cd YOUR-REPO-NAME
+   git clone https://github.com/taqiyaDevHub/Multi-Model-Ensemble-for-Noisy-Data-Classification.git
+   cd Multi-Model-Ensemble-for-Noisy-Data-Classification
    ```
 2. Install the requirements:
    ```bash
